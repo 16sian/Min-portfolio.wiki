@@ -1,4 +1,4 @@
-### 
+Denna uppgift gick ut på att skapa en nuvarande produkt av ett nytt material. Då jag är intresserad i motorsport och har en del kunskap inom det ämnet så valde jag att utveckla ett nytt skydd med ett nytt material.
 
 
 
