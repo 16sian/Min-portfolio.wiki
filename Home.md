@@ -1,1 +1,3 @@
-Welcome to the Min-portfolio wiki!
+## Välkommen till Min Portfolio Wiki!
+
+Här kan du hitta information om mina arbeten från gymnasiet.
