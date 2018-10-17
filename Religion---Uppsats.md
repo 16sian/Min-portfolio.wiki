@@ -8,7 +8,8 @@ _Kunskaper om människors identitet i relation till religioner och livsåskådni
 _Kunskaper om olika uppfattningar om relationen mellan religion och vetenskap samt förmåga att analysera dessa._
 _Förmåga att använda etiska begrepp, teorier och modeller._
 _Förmåga att undersöka och analysera etiska frågor i relation till kristendomen, andra religioner och livsåskådningar.”_
-_Moment_ 1:
+
+Moment 1:
 Inledningen - Vad är religion?
 Jämför Ciceros, Marx, tylers och Eliades olika definitioner av ordet religion. Varför använder de ordet på så olika sätt? Vilken definition tycker du ligger närmast hur du själv använder ordet? Vilka grupper tror du inte skulle hålla med om din definition av ordet “religion”:
 
